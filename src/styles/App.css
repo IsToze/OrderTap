@@ -1,0 +1,103 @@
+/* Mise en page générale */
+body {
+    margin: 0;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    background: #0f172a; /* bleu foncé */
+    color: #e5e7eb;     /* gris clair */
+}
+
+.game-container {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 1.5rem;
+}
+
+/* Titre */
+.game-title {
+    font-size: 2.2rem;
+    margin: 0;
+    letter-spacing: 0.05em;
+}
+
+/* Message */
+.game-message {
+    margin: 0;
+    font-size: 1rem;
+    opacity: 0.9;
+    text-align: center;
+    max-width: 400px;
+}
+
+/* Bouton principal */
+.game-button {
+    padding: 0.6rem 1.4rem;
+    border-radius: 999px;
+    border: none;
+    font-size: 1rem;
+    cursor: pointer;
+    background: #3b82f6;
+    color: white;
+    font-weight: 600;
+    box-shadow: 0 10px 25px rgba(59, 130, 246, 0.4);
+    transition: transform 0.1s ease, box-shadow 0.1s ease, background 0.2s ease;
+}
+
+.game-button:hover {
+    background: #2563eb;
+    transform: translateY(-1px);
+    box-shadow: 0 14px 30px rgba(37, 99, 235, 0.5);
+}
+
+.game-button:active {
+    transform: translateY(1px) scale(0.98);
+    box-shadow: 0 6px 18px rgba(37, 99, 235, 0.4);
+}
+
+/* Grille de cercles */
+.circles-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 80px);
+    gap: 1rem;
+    margin-top: 1rem;
+}
+
+/* Cercles */
+.circle {
+    width: 80px;
+    height: 80px;
+    border-radius: 999px;
+    border: none;
+    font-size: 1.5rem;
+    font-weight: 700;
+    cursor: pointer;
+    background: radial-gradient(circle at 30% 20%, #38bdf8, #1d4ed8);
+    color: white;
+    box-shadow: 0 8px 18px rgba(15, 23, 42, 0.8);
+    transition: transform 0.1s ease, box-shadow 0.1s ease, filter 0.1s ease;
+}
+
+.circle:hover:not(:disabled) {
+    transform: translateY(-2px) scale(1.03);
+    box-shadow: 0 12px 22px rgba(15, 23, 42, 0.9);
+    filter: brightness(1.1);
+}
+
+.circle:active:not(:disabled) {
+    transform: translateY(1px) scale(0.97);
+    box-shadow: 0 5px 15px rgba(15, 23, 42, 0.8);
+}
+
+.circle:disabled {
+    cursor: default;
+    opacity: 0.8;
+}
+
+/* Zone d'indication */
+.hint {
+    margin-top: 0.5rem;
+    font-size: 0.95rem;
+    opacity: 0.9;
+}
